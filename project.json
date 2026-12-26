@@ -6,41 +6,29 @@
     "en": "Household living standards and women's work in Cameroon"
   },
   "summary": {
-    "fr": "Niveau de vie des ménages et travail des femmes au Cameroun par les modèles logit multinomial et Tobit.",
+    "fr": "L'instruction et la résidence en milieu urbain sont associées à un niveau de vie et à des gains plus élevés, mais leur lien avec le temps de travail des femmes n'est pas uniforme.",
     "en": "Household living standards and women's work in Cameroon with multinomial logit and Tobit models."
   },
   "description": {
     "fr": [
-      "Qu'est-ce qui est associé au niveau de vie des ménages camerounais, puis au temps de travail et aux gains des femmes ? La première partie estime un logit multinomial sur l'ECAM 2 (2001), la seconde des modèles Tobit, de Cragg et de Heckman sur l'ECAM 4 (2014).",
-      "Le logit multinomial (pseudo-R2 de McFadden de 0,199) associe l'éducation et le milieu urbain à un niveau de vie plus élevé. Le Tobit est rejeté au profit du modèle de Cragg : la participation au travail et sa durée doivent se lire séparément. Ces résultats sont des associations, pas des effets causaux."
+      "Ce rapport applique les modèles à variable dépendante qualitative et limitée à deux enquêtes camerounaises auprès des ménages. La première partie explique le niveau de vie des ménages, en trois modalités, à partir de l'ECAM 2 (2001). La seconde étudie le temps de travail et les gains des femmes à partir de l'ECAM 4 (2014), avec les modèles de Tobit, de Cragg et de Heckman.",
+      "Le test de Brant conduit à écarter le logit ordonné au profit du logit multinomial (pseudo-R2 de McFadden de 0,199), dans lequel l'instruction et le milieu urbain sont associés à un niveau de vie plus élevé. Le modèle de Tobit est rejeté au profit de celui de Cragg : en ville, la probabilité de travailler est plus faible, mais les femmes occupées travaillent davantage d'heures. Les gains augmentent avec l'instruction, de 35 % au primaire à 360 % au supérieur par rapport aux femmes non scolarisées. Ces associations n'ont pas d'interprétation causale."
     ],
     "en": [
       "What is associated with the living standards of Cameroonian households, and then with women's working time and earnings? Part one estimates a multinomial logit on ECAM 2 (2001), part two Tobit, Cragg and Heckman models on ECAM 4 (2014).",
       "The multinomial logit (McFadden pseudo-R2 of 0.199) links education and urban residence with higher living standards. The Tobit model is rejected in favour of Cragg's: participation and hours worked have to be read separately. These results are associations, not causal effects."
     ]
   },
-  "methods": [
-    "Multinomial logit",
-    "Tobit",
-    "Cragg",
-    "Heckman"
-  ],
-  "tools": [
-    "R",
-    "LaTeX"
-  ],
+  "methods": ["Multinomial logit", "Tobit", "Cragg", "Heckman"],
+  "tools": ["R", "LaTeX"],
   "date": "2026",
-  "authors": [
-    "YOUMBI BILLONG Joël"
-  ],
+  "authors": ["YOUMBI BILLONG Joël"],
   "role": {
     "fr": "Version remaniée par l'auteur d'un travail académique collectif.",
     "en": "Revised by the author from a collective academic project."
   },
   "languages": {
-    "report": [
-      "fr"
-    ],
+    "report": ["fr"],
     "app": []
   },
   "links": {
